@@ -53,3 +53,11 @@ PhishGuard is an educational project that uses rule-based URL analysis. It does 
 ## 👩‍💻 Author
 
 Created as a Python project to explore cybersecurity and phishing URL detection.
+
+## 📸 Screenshots
+
+### Main Interface
+![PhishGuard GUI](screenshots/phishguard-demo.png)
+
+### High Risk Detection
+![High Risk Result](screenshots/phishguard-high-risk.png)
