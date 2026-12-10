@@ -57,7 +57,7 @@ Created as a Python project to explore cybersecurity and phishing URL detection.
 ## 📸 Screenshots
 
 ### Main Interface
-![PhishGuard GUI](Screenshots/phishguard-demo.png)
+![PhishGuard GUI](Screenshots/phishguard-demo.png.png)
 
 ### High Risk Detection
-![High Risk Result](Screenshots/phishguard-high-risk.png)
+![High Risk Result](Screenshots/phishguard-high-risk.png.png)
