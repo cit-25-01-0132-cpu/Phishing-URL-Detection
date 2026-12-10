@@ -27,7 +27,7 @@ It provides a graphical user interface (GUI) built with Tkinter, allowing users 
 1. Clone this repository:
 
    ```bash
-  (https://github.com/cit-25-01-0132-cpu/Phishing-URL-Detection/new/main)
+   git clone https://github.com/cit-25-01-0132-cpu/Phishing-URL-Detection.git
    ```
 
 2. Open the project folder.
@@ -40,7 +40,7 @@ It provides a graphical user interface (GUI) built with Tkinter, allowing users 
 
 ## 📊 Risk Classification
 
-| Risk Score | Risk Level |
+| **Risk Score** | **Risk Level** |
 |---|---|
 | 0–1 | Low Risk |
 | 2–3 | Medium Risk |
